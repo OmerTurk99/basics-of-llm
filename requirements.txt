@@ -1,0 +1,8 @@
+sentence-transformers
+scikit-learn
+matplotlib
+numpy
+transformers
+torch
+streamlit
+plotly
